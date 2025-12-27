@@ -1,0 +1,10 @@
+{
+  "name": "Local DM Editor",
+  "description": "Edit DM messages locally (visual only)",
+  "authors": [
+    {
+      "name": "kyliegotmotion"
+    }
+  ],
+  "main": "index.js"
+}
